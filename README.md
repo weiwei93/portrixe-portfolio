@@ -1,5 +1,7 @@
 # Portrixe — Portfolio Site Replica
 
+Live: https://weiwei93.github.io/portrixe-portfolio/
+
 A single-file, dependency-free replica of the [Portrixe](https://portrixe.framer.website/) Framer portfolio template: layout, typography, color palette, scroll/reveal animations and responsive breakpoints, rebuilt with plain HTML, CSS and vanilla JavaScript.
 
 ## Structure
