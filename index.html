@@ -662,6 +662,25 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
     window.addEventListener('load', ask);
     [80, 260, 620, 1200].forEach(function(t){ setTimeout(ask, t); });
     sweep();
+
+    /* 兜底：部分环境（后台标签、被遮挡的窗口）里过渡动画时钟会暂停，
+       已进入视口的元素会一直停在起始态。这里对仍未完成过渡的元素直接落到终态。 */
+    [2200, 4000].forEach(function(t){
+      setTimeout(function(){
+        revealEls.forEach(function(el){
+          if (!el.classList.contains('in')) { return; }
+          var op = parseFloat(getComputedStyle(el).opacity);
+          if (op < 0.92) {
+            el.style.transition = 'none';
+            el.style.opacity = '1';
+            el.style.translate = '0 0';
+            el.style.scale = '1';
+            el.style.rotate = '0deg';
+            el.style.filter = 'none';
+          }
+        });
+      }, t);
+    });
   }
 
   /* ---------- 头图视频：减弱动效时停播 ---------- */
