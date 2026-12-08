@@ -85,8 +85,8 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 
 /* ===== 首屏 ===== */
 .hero{position:relative;height:calc(100vh - var(--head));height:calc(100svh - var(--head));min-height:520px;overflow:hidden;background:#1B0704}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 38%}
-.hero-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.08) 48%,rgba(0,0,0,.62) 100%)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,.12) 52%,rgba(0,0,0,.8) 100%)}
 .hero-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;padding:20px var(--gutter) 26px}
 .hero-services{display:flex;flex-wrap:wrap;gap:6px 14px;color:#fff;font-size:14px;font-weight:500;line-height:1.5}
 .hero-bottom{display:flex;flex-direction:column;gap:14px}
@@ -319,7 +319,7 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 
 <!-- ===== 首屏 ===== -->
 <section class="hero" id="top">
-  <img class="hero-img rv-img" src="assets/hero.jpg" alt="穿红色连帽衫的男子侧脸，强烈的红光打在深红色背景上" decoding="async" fetchpriority="high">
+  <video class="hero-img rv-img" id="heroVid" src="assets/hero-web.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="头图视频：红色背景前的女孩，橙红色图形字铺满画面"></video>
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-in">
     <div class="hero-services" data-rv="fade" style="transition-delay:.35s">
@@ -662,6 +662,18 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
     window.addEventListener('load', ask);
     [80, 260, 620, 1200].forEach(function(t){ setTimeout(ask, t); });
     sweep();
+  }
+
+  /* ---------- 头图视频：减弱动效时停播 ---------- */
+  var hv = document.getElementById('heroVid');
+  if (hv) {
+    if (reduce) {
+      try { hv.pause(); } catch (e) {}
+    } else {
+      hv.muted = true;
+      var p = hv.play();
+      if (p && p.catch) { p.catch(function(){}); }
+    }
   }
 
   /* ---------- 首屏九图轮播 + 橙色进度条 ---------- */
