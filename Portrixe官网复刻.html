@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portrixe® — Creative Personal Portfolio &amp; Agency</title>
-<meta name="description" content="Portrixe® — design that drives impact. Brand identity, UI/UX design and web development for ambitious brands.">
+<title>珀萃® — 创意设计与品牌工作室</title>
+<meta name="description" content="珀萃® — 让设计驱动影响力。为有雄心的品牌提供品牌识别、界面体验设计与网站开发。">
 <meta name="theme-color" content="#131516">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23FB4A1B'/%3E%3Cg fill='%23fff'%3E%3Crect x='9' y='14' width='14' height='2'/%3E%3Crect x='9' y='18' width='14' height='2'/%3E%3C/g%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js');</script>
@@ -242,7 +242,7 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 .cta{position:relative;background:var(--dark);color:var(--ink);text-align:center;overflow:hidden;padding:64px 0 44px}
 .marquee{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;overflow:hidden;pointer-events:none}
 .marquee-track{display:flex;width:max-content;white-space:nowrap;animation:marquee 24s linear infinite}
-.marquee-track span{font-size:80px;font-weight:700;line-height:1.15;letter-spacing:-.02em;padding-right:.24em}
+.marquee-track span{font-size:80px;font-weight:700;line-height:1.15;letter-spacing:.01em;padding-right:.34em}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .cta-img{position:relative;z-index:2;width:min(66vw,345px);aspect-ratio:345/461;object-fit:cover;object-position:50% 28%;border-radius:4px;margin:0 auto}
 .cta-link{position:relative;z-index:2;display:inline-block;margin-top:24px;font-size:16px;line-height:1.5;color:#fff;padding-bottom:3px;border-bottom:1px solid rgba(255,255,255,.5);transition:color .25s,border-color .25s}
@@ -270,12 +270,12 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 .socials a:hover{background:rgba(255,255,255,.09)}
 .socials svg{width:19px;height:19px;stroke:#fff;fill:none;stroke-width:1.4}
 .foot-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;color:var(--sub);font-size:16px;line-height:1.5;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
-.bigmark{font-size:clamp(60px,26vw,300px);font-weight:900;line-height:.78;letter-spacing:-.045em;white-space:nowrap;margin:26px 0 -0.16em;overflow:hidden}
+.bigmark{font-size:clamp(56px,24vw,280px);font-weight:900;line-height:1.06;letter-spacing:0;white-space:nowrap;margin:18px 0 0;padding-bottom:4px;overflow:hidden}
 .bigmark .reg{font-size:.34em;vertical-align:.7em;letter-spacing:0}
 @media (min-width:768px){
   .foot .wrap{padding-top:34px}
   .foot-nav{gap:12px 34px}
-  .bigmark{margin:40px 0 -0.17em}
+  .bigmark{margin:34px 0 0}
 }
 
 /* ===== 减弱动效 ===== */
@@ -294,45 +294,45 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 
 <header class="head">
   <div class="wrap">
-    <a class="logo" href="#top">Portrixe®</a>
-    <button class="iconbtn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+    <a class="logo" href="#top">珀萃®</a>
+    <button class="iconbtn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="打开菜单">
       <span class="bars"><i></i><i></i></span>
     </button>
   </div>
 </header>
 
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site navigation">
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="站点导航">
   <div class="menu-top">
-    <span class="logo">Portrixe®</span>
-    <button class="iconbtn" type="button" id="menuClose" aria-label="Close menu">
+    <span class="logo">珀萃®</span>
+    <button class="iconbtn" type="button" id="menuClose" aria-label="关闭菜单">
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg>
     </button>
   </div>
-  <nav class="menu-list" aria-label="Sections">
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#expertise">Expertise</a>
-    <a href="#insights">Blogs</a>
-    <a href="#contact">Contact</a>
+  <nav class="menu-list" aria-label="栏目">
+    <a href="#about">关于</a>
+    <a href="#projects">项目</a>
+    <a href="#expertise">能力</a>
+    <a href="#insights">洞察</a>
+    <a href="#contact">联系</a>
   </nav>
 </div>
 
 <!-- ===== 首屏 ===== -->
 <section class="hero" id="top">
-  <img class="hero-img rv-img" src="assets/hero.jpg" alt="Man in a red hoodie seen in profile, lit by hard red light against a dark red background" decoding="async" fetchpriority="high">
+  <img class="hero-img rv-img" src="assets/hero.jpg" alt="穿红色连帽衫的男子侧脸，强烈的红光打在深红色背景上" decoding="async" fetchpriority="high">
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-in">
     <div class="hero-services" data-rv="fade" style="transition-delay:.35s">
-      <span>Brand Identity</span>
-      <span>UI/UX Design</span>
-      <span>Web Development</span>
+      <span>品牌识别</span>
+      <span>界面与体验设计</span>
+      <span>网站开发</span>
     </div>
     <div class="hero-bottom">
       <div class="hero-title" data-rv style="transition-delay:.2s">
-        <p>Design that drives impact.</p>
-        <div class="hero-brand">Portrixe®</div>
+        <p>让设计驱动影响力。</p>
+        <div class="hero-brand">珀萃®</div>
       </div>
-      <a class="hero-slider" href="#projects" aria-label="Selected projects slideshow">
+      <a class="hero-slider" href="#projects" aria-label="精选作品轮播">
         <div class="sv-card" id="svCard">
           <div class="sv-slide on"><img src="assets/p-prismico.jpg" alt="" decoding="async"></div>
           <div class="sv-slide"><img src="assets/p-lumina.jpg" alt="" loading="lazy" decoding="async"></div>
@@ -352,10 +352,10 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 
 <!-- ===== 引言 ===== -->
 <section class="intro">
-  <h2 class="intro-statement" data-rv="blur">We craft bold digital experiences that engage audiences, elevate brands, and deliver real impact.</h2>
+  <h2 class="intro-statement" data-rv="blur">我们打造大胆的数字体验，吸引受众、提升品牌，并带来真实的影响力。</h2>
   <div class="intro-figs">
-    <figure class="iA"><img class="rv-img" src="assets/intro-a.jpg" alt="Woman in an orange coat in profile, hair blown across a pink-to-orange background" loading="lazy" decoding="async"></figure>
-    <figure class="iB"><img class="rv-img" src="assets/intro-b.jpg" alt="Close-up of a face lit in red with colourful streaks of light" loading="lazy" decoding="async"></figure>
+    <figure class="iA"><img class="rv-img" src="assets/intro-a.jpg" alt="穿橙色外套的女性侧脸，发丝拂过粉橙渐变背景" loading="lazy" decoding="async"></figure>
+    <figure class="iB"><img class="rv-img" src="assets/intro-b.jpg" alt="红光中的面部特写，交错的彩色光带划过" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 
@@ -364,19 +364,19 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
   <div class="wrap">
     <div class="about-in">
       <div class="about-media">
-        <img class="rv-img" src="assets/about.jpg" alt="Silhouetted profile of a man against a warm orange backlight" loading="lazy" decoding="async">
-        <p class="about-copy" data-rv="blur">We create meaningful digital experiences by combining strategy, design, and technology to help brands grow and stand out.</p>
+        <img class="rv-img" src="assets/about.jpg" alt="暖橙色逆光下的男性剪影" loading="lazy" decoding="async">
+        <p class="about-copy" data-rv="blur">我们以策略、设计与技术相结合，创造有意义的数字体验，帮助品牌成长并脱颖而出。</p>
       </div>
-      <h2 class="about-title" data-rv="blur">About</h2>
+      <h2 class="about-title" data-rv="blur">关于</h2>
     </div>
     <div class="stats" data-rv>
       <div class="stat">
         <div class="stat-n">15 +</div>
-        <div class="stat-l">Years Experience</div>
+        <div class="stat-l">年行业经验</div>
       </div>
       <div class="stat stat--right">
         <div class="stat-n">10K+</div>
-        <div class="stat-l">Clients Worldwide</div>
+        <div class="stat-l">全球合作客户</div>
       </div>
     </div>
   </div>
@@ -385,37 +385,37 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 <!-- ===== 能力 ===== -->
 <section class="expertise" id="expertise">
   <div class="wrap">
-    <h2 class="exp-head" data-rv="blur">Expertise</h2>
+    <h2 class="exp-head" data-rv="blur">专业能力</h2>
 
     <div class="exp-card rv-rot">
-      <img class="rv-img" src="assets/exp-brand.jpg" alt="Man in a white t-shirt against an orange background, lit from the side" loading="lazy" decoding="async">
+      <img class="rv-img" src="assets/exp-brand.jpg" alt="橙色背景前的白 T 恤男子，侧光造型" loading="lazy" decoding="async">
       <div class="exp-cap" data-rv="blur">
-        <h3>Brand Identity</h3>
-        <p>Creating distinctive visual identities that define and elevate brands.</p>
+        <h3>品牌识别</h3>
+        <p>打造独特而鲜明的视觉识别，定义并提升品牌。</p>
       </div>
     </div>
 
     <div class="exp-card rv-rot">
-      <img class="rv-img" src="assets/exp-digital.jpg" alt="Silhouette of a woman wearing sunglasses against an orange gradient" loading="lazy" decoding="async">
+      <img class="rv-img" src="assets/exp-digital.jpg" alt="橙色渐变前戴墨镜的女性剪影" loading="lazy" decoding="async">
       <div class="exp-cap" data-rv="blur" style="transition-delay:.08s">
-        <h3>Digital Design</h3>
-        <p>Designing modern interfaces and seamless user experiences.</p>
+        <h3>数字设计</h3>
+        <p>设计现代的界面与顺滑的用户体验。</p>
       </div>
     </div>
 
     <div class="exp-card rv-rot">
-      <img class="rv-img" src="assets/exp-web.jpg" alt="Man looking upward with hands raised, lit in red and orange" loading="lazy" decoding="async">
+      <img class="rv-img" src="assets/exp-web.jpg" alt="举双手仰望的男子，红色与橙色交织打光" loading="lazy" decoding="async">
       <div class="exp-cap" data-rv="blur" style="transition-delay:.16s">
-        <h3>Web Development</h3>
-        <p>Building fast, scalable, and high-performance digital products.</p>
+        <h3>网站开发</h3>
+        <p>构建快速、可扩展的高性能数字产品。</p>
       </div>
     </div>
 
     <div class="exp-card rv-rot">
-      <img class="rv-img" src="assets/exp-direction.jpg" alt="Woman in a red silk dress dancing against a deep red background" loading="lazy" decoding="async">
+      <img class="rv-img" src="assets/exp-direction.jpg" alt="红色丝绸长裙在深红背景中旋转起舞" loading="lazy" decoding="async">
       <div class="exp-cap" data-rv="blur" style="transition-delay:.24s">
-        <h3>Creative Direction</h3>
-        <p>Leading visual concepts and crafting compelling brand narratives.</p>
+        <h3>创意指导</h3>
+        <p>主导视觉概念，构筑有说服力的品牌叙事。</p>
       </div>
     </div>
   </div>
@@ -426,19 +426,19 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
   <div class="wrap">
     <div class="quote-panel" data-rv="blur">
       <div class="quote-body">
-        <div class="stars" role="img" aria-label="Rated five out of five">
+        <div class="stars" role="img" aria-label="评分五星">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.9 1.3 7-6.2-3.4-6.2 3.4 1.3-7-5.1-4.9 7-.9z"/></svg>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.9 1.3 7-6.2-3.4-6.2 3.4 1.3-7-5.1-4.9 7-.9z"/></svg>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.9 1.3 7-6.2-3.4-6.2 3.4 1.3-7-5.1-4.9 7-.9z"/></svg>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.9 1.3 7-6.2-3.4-6.2 3.4 1.3-7-5.1-4.9 7-.9z"/></svg>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3 6.4 7 .9-5.1 4.9 1.3 7-6.2-3.4-6.2 3.4 1.3-7-5.1-4.9 7-.9z"/></svg>
         </div>
-        <p class="quote-text">“The team delivered beyond expectations. From concept to execution, every detail was handled with precision and creativity. Truly a world-class experience.”</p>
-        <div class="quote-name">Sarah Williams</div>
-        <div class="quote-role">Brand Manager, Lumina</div>
+        <p class="quote-text">“从概念到落地，每个细节都处理得精准而富有创意，交付远超预期。真正世界级的体验。”</p>
+        <div class="quote-name">莎拉·威廉姆斯</div>
+        <div class="quote-role">品牌经理，Lumina</div>
       </div>
       <div class="quote-img">
-        <img class="rv-img" src="assets/testimonial.jpg" alt="Studio portrait of a woman in a grey tweed coat against a deep red backdrop" loading="lazy" decoding="async">
+        <img class="rv-img" src="assets/testimonial.jpg" alt="深红背景下的女性影棚肖像，身着灰色粗花呢外套" loading="lazy" decoding="async">
       </div>
     </div>
   </div>
@@ -447,50 +447,50 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 <!-- ===== 精选作品 ===== -->
 <section class="projects" id="projects">
   <div class="wrap">
-    <h2 data-rv="blur">Selected Projects</h2>
+    <h2 data-rv="blur">精选项目</h2>
 
     <article class="prow">
-      <figure class="pimg"><img class="rv-img" src="assets/p-prismico.jpg" alt="Glass perfume bottle covered in water droplets against a deep red gradient" loading="lazy" decoding="async"></figure>
+      <figure class="pimg"><img class="rv-img" src="assets/p-prismico.jpg" alt="深红渐变背景上布满水滴的玻璃香水瓶" loading="lazy" decoding="async"></figure>
       <div class="ptext" data-rv="blur">
         <div class="rule" aria-hidden="true"></div>
         <h3>Prismico</h3>
-        <p>Brand Identity, Digital Design</p>
+        <p>品牌识别，数字设计</p>
       </div>
     </article>
 
     <article class="prow flip">
-      <figure class="pimg"><img class="rv-img" src="assets/p-lumina.jpg" alt="Woman's upturned face lit in magenta and teal" loading="lazy" decoding="async"></figure>
+      <figure class="pimg"><img class="rv-img" src="assets/p-lumina.jpg" alt="洋红与青绿双色打光的女性仰面特写" loading="lazy" decoding="async"></figure>
       <div class="ptext" data-rv="blur">
         <div class="rule" aria-hidden="true"></div>
         <h3>Lumina</h3>
-        <p>UI/UX Design, Web Experience</p>
+        <p>界面与体验设计，网页体验</p>
       </div>
     </article>
 
     <article class="prow">
-      <figure class="pimg"><img class="rv-img" src="assets/p-velar.jpg" alt="Half a face in silhouette framed by a metal ring and fine grid lines on dark teal" loading="lazy" decoding="async"></figure>
+      <figure class="pimg"><img class="rv-img" src="assets/p-velar.jpg" alt="青绿暗调中半张脸与金属环、细网格叠合" loading="lazy" decoding="async"></figure>
       <div class="ptext" data-rv="blur">
         <div class="rule" aria-hidden="true"></div>
         <h3>Velar</h3>
-        <p>Creative Direction, Visual Identity</p>
+        <p>创意指导，视觉识别</p>
       </div>
     </article>
 
     <article class="prow flip">
-      <figure class="pimg"><img class="rv-img" src="assets/p-neura.jpg" alt="Metal ring installation suspended above a dark grid, edge-lit in warm orange" loading="lazy" decoding="async"></figure>
+      <figure class="pimg"><img class="rv-img" src="assets/p-neura.jpg" alt="深色网格上方悬浮的金属环装置，暖橙轮廓光" loading="lazy" decoding="async"></figure>
       <div class="ptext" data-rv="blur">
         <div class="rule" aria-hidden="true"></div>
         <h3>Neura</h3>
-        <p>Product Design, Development</p>
+        <p>产品设计，开发落地</p>
       </div>
     </article>
 
     <article class="prow">
-      <figure class="pimg"><img class="rv-img" src="assets/p-axion.jpg" alt="Silver compact camera with a colourful woven strap on a light background" loading="lazy" decoding="async"></figure>
+      <figure class="pimg"><img class="rv-img" src="assets/p-axion.jpg" alt="浅色背景上的银色卡片相机与彩色编织挂绳" loading="lazy" decoding="async"></figure>
       <div class="ptext" data-rv="blur">
         <div class="rule" aria-hidden="true"></div>
         <h3>Axion</h3>
-        <p>Digital Strategy, Web Design</p>
+        <p>数字策略，网页设计</p>
       </div>
     </article>
   </div>
@@ -499,31 +499,31 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 <!-- ===== 奖项 ===== -->
 <section class="awards">
   <div class="wrap">
-    <h2 data-rv="blur">All Awards</h2>
+    <h2 data-rv="blur">奖项荣誉</h2>
     <div class="awards-list">
       <div class="award" data-rv="blur">
         <span class="no">01</span>
-        <div><div class="name">Aether Studio</div><div class="cat">Branding &amp; Web Design</div></div>
+        <div><div class="name">Aether Studio</div><div class="cat">品牌与网页设计</div></div>
         <span class="yr">2025</span>
       </div>
       <div class="award" data-rv="blur" style="transition-delay:.06s">
         <span class="no">02</span>
-        <div><div class="name">Nova Collective</div><div class="cat">UI/UX Design</div></div>
+        <div><div class="name">Nova Collective</div><div class="cat">界面与体验设计</div></div>
         <span class="yr">2025</span>
       </div>
       <div class="award" data-rv="blur" style="transition-delay:.12s">
         <span class="no">03</span>
-        <div><div class="name">Orion Identity</div><div class="cat">Digital Product Design</div></div>
+        <div><div class="name">Orion Identity</div><div class="cat">数字产品设计</div></div>
         <span class="yr">2024</span>
       </div>
       <div class="award" data-rv="blur" style="transition-delay:.18s">
         <span class="no">04</span>
-        <div><div class="name">Future Archive</div><div class="cat">Creative Direction</div></div>
+        <div><div class="name">Future Archive</div><div class="cat">创意指导</div></div>
         <span class="yr">2024</span>
       </div>
       <div class="award" data-rv="blur" style="transition-delay:.24s">
         <span class="no">05</span>
-        <div><div class="name">Parallel Forms</div><div class="cat">Art Direction</div></div>
+        <div><div class="name">Parallel Forms</div><div class="cat">艺术指导</div></div>
         <span class="yr">2023</span>
       </div>
     </div>
@@ -533,27 +533,27 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 <!-- ===== 洞察 ===== -->
 <section class="insights" id="insights">
   <div class="wrap">
-    <h2 data-rv="blur">Latest Insights</h2>
+    <h2 data-rv="blur">最新洞察</h2>
     <div class="ins-grid">
       <article class="ins-card">
-        <img class="rv-img" src="assets/insight-1.jpg" alt="Woman's face crossed by horizontal bands of red, yellow and teal light" loading="lazy" decoding="async">
-        <div class="date" data-rv="blur">March 23, 2026</div>
-        <h3 data-rv="blur">Design Trends in Motion</h3>
+        <img class="rv-img" src="assets/insight-1.jpg" alt="女性面部被红黄青三色横向光带切割" loading="lazy" decoding="async">
+        <div class="date" data-rv="blur">2026 年 3 月 23 日</div>
+        <h3 data-rv="blur">动态中的设计趋势</h3>
       </article>
       <article class="ins-card">
-        <img class="rv-img" src="assets/insight-2.jpg" alt="Young man against a yellow background with wind-blown hair" loading="lazy" decoding="async">
-        <div class="date" data-rv="blur" style="transition-delay:.08s">March 24, 2026</div>
-        <h3 data-rv="blur" style="transition-delay:.08s">Exploring Modern Visual Identity</h3>
+        <img class="rv-img" src="assets/insight-2.jpg" alt="黄色背景前被风吹动头发的年轻男子" loading="lazy" decoding="async">
+        <div class="date" data-rv="blur" style="transition-delay:.08s">2026 年 3 月 24 日</div>
+        <h3 data-rv="blur" style="transition-delay:.08s">现代视觉识别探索</h3>
       </article>
       <article class="ins-card">
-        <img class="rv-img" src="assets/insight-3.jpg" alt="Woman in a rainbow straw hat against a cold teal background" loading="lazy" decoding="async">
-        <div class="date" data-rv="blur">March 25, 2026</div>
-        <h3 data-rv="blur">The Future of Digital Aesthetics</h3>
+        <img class="rv-img" src="assets/insight-3.jpg" alt="冷青绿背景前戴彩色条纹宽檐帽的女性" loading="lazy" decoding="async">
+        <div class="date" data-rv="blur">2026 年 3 月 25 日</div>
+        <h3 data-rv="blur">数字美学的未来</h3>
       </article>
       <article class="ins-card">
-        <img class="rv-img" src="assets/insight-4.jpg" alt="Man in round reflective sunglasses against a vivid orange background" loading="lazy" decoding="async">
-        <div class="date" data-rv="blur" style="transition-delay:.08s">March 26, 2026</div>
-        <h3 data-rv="blur" style="transition-delay:.08s">Designing for User Experience</h3>
+        <img class="rv-img" src="assets/insight-4.jpg" alt="明亮橙色背景前戴圆形反光墨镜的男子" loading="lazy" decoding="async">
+        <div class="date" data-rv="blur" style="transition-delay:.08s">2026 年 3 月 26 日</div>
+        <h3 data-rv="blur" style="transition-delay:.08s">为用户体验而设计</h3>
       </article>
     </div>
   </div>
@@ -563,42 +563,42 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
 <section class="cta" id="contact">
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Get in touch</span><span>Get in touch</span><span>Get in touch</span>
-      <span>Get in touch</span><span>Get in touch</span><span>Get in touch</span>
+      <span>联系我们</span><span>联系我们</span><span>联系我们</span>
+      <span>联系我们</span><span>联系我们</span><span>联系我们</span>
     </div>
   </div>
-  <img class="cta-img rv-img" src="assets/cta.jpg" alt="Woman with round metal glasses against an orange background" loading="lazy" decoding="async">
-  <a class="cta-link" href="mailto:hello@portrixe.studio">Contact Us</a>
+  <img class="cta-img rv-img" src="assets/cta.jpg" alt="橙色背景前戴圆形金属框眼镜的女性" loading="lazy" decoding="async">
+  <a class="cta-link" href="mailto:hello@portrixe.studio">与我们联系</a>
 </section>
 
 <!-- ===== 页脚 ===== -->
 <footer class="foot">
   <div class="wrap">
     <div class="foot-row">
-      <nav class="foot-nav" aria-label="Footer navigation">
-        <a href="#top">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#insights">Blogs</a>
-        <a href="#contact">Contact</a>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="#top">首页</a>
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#insights">洞察</a>
+        <a href="#contact">联系</a>
       </nav>
       <div class="socials">
-        <a href="#contact" aria-label="Studio location">
+        <a href="#contact" aria-label="工作室地址">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4"/><ellipse cx="12" cy="12" rx="4.6" ry="9.2"/></svg>
         </a>
-        <a href="mailto:hello@portrixe.studio" aria-label="Email the studio">
+        <a href="mailto:hello@portrixe.studio" aria-label="邮件联系工作室">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.5V4"/><path d="M7.2 8.8L12 4l4.8 4.8"/><path d="M5.5 14.5v5h13v-5"/></svg>
         </a>
-        <a href="https://x.com" target="_blank" rel="noopener" aria-label="Portrixe on X">
+        <a href="https://x.com" target="_blank" rel="noopener" aria-label="珀萃的 X 主页">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg>
         </a>
       </div>
     </div>
     <div class="foot-meta">
-      <span>Portrixe® — Creative Studio</span>
-      <span>© 2026 Portrixe. All rights reserved.</span>
+      <span>珀萃® — 创意设计工作室</span>
+      <span>© 2026 珀萃。保留所有权利。</span>
     </div>
-    <div class="bigmark" data-rv="blur">Portrixe<span class="reg">®</span></div>
+    <div class="bigmark" data-rv="blur">珀萃<span class="reg">®</span></div>
   </div>
 </footer>
 
@@ -701,13 +701,14 @@ button{font:inherit;border:0;background:none;padding:0;cursor:pointer}
     if (!reduce) {
       qt.textContent = '';
       var frag = document.createDocumentFragment();
-      var parts = raw.split(' ');
+      var cjk = /[\u4e00-\u9fa5]/.test(raw);
+      var parts = cjk ? Array.from(raw) : raw.split(' ');
       parts.forEach(function(word, i){
         var s = document.createElement('span');
         s.className = 'w';
         s.textContent = word;
         frag.appendChild(s);
-        if (i < parts.length - 1) { frag.appendChild(document.createTextNode(' ')); }
+        if (!cjk && i < parts.length - 1) { frag.appendChild(document.createTextNode(' ')); }
       });
       qt.appendChild(frag);
 
